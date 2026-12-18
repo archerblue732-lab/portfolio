@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI workflow automation, voice agents, and custom API integrations by Mubashir Khalil, a Make.com Level 5 Certified developer.">
+  <meta name="theme-color" content="#151619">
+  <title>Mubashir Khalil | AI Automation Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <script>try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}</script>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body id="top" class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><span>Mubashir Khalil</span></a>
+      <nav aria-label="Main navigation">
+        <a href="portfolio.html">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+      </nav>
+      <button type="button" class="button button-small" data-contact>Let's talk</button>
+      <button type="button" class="theme-toggle" aria-label="Use light theme" title="Use light theme">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <g class="theme-sun">
+            <circle cx="12" cy="12" r="4.25"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+          </g>
+          <path class="theme-moon" d="M20.85 13.45A9 9 0 0 1 10.55 3.15a9 9 0 1 0 10.3 10.3Z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero-track" aria-labelledby="hero-title"
+      data-pin-media="(prefers-reduced-motion: no-preference) and (min-width: 761px) and (min-height: 34rem), (prefers-reduced-motion: no-preference) and (max-width: 760px) and (orientation: portrait)">
+      <script>
+        (() => {
+          const track = document.currentScript.parentElement;
+          if (!matchMedia(track.dataset.pinMedia).matches) return;
+          const header = document.querySelector('.site-header');
+          track.style.setProperty('--hero-header-height', header.offsetHeight + 'px');
+          track.classList.add('is-pinned');
+          addEventListener('load', () => {
+            if (!track.hasAttribute('data-hero-controller')) track.classList.remove('is-pinned');
+          }, { once: true });
+        })();
+      </script>
+      <div class="wrap hero">
+        <div class="hero-copy">
+          <h1 id="hero-title">Hi, I’m<br>Mubashir Khalil</h1>
+          <div class="hero-skills">
+            <span class="hero-skill">Automation Developer</span>
+            <span class="hero-skill">Make.com Expert</span>
+            <span class="hero-skill">n8n Developer</span>
+            <span class="hero-skill">AI Agent Developer</span>
+            <span class="hero-skill">API Integration Specialist</span>
+            <span class="hero-skill">Workflow Automation Specialist</span>
+          </div>
+          <p class="hero-description">I build reliable automations, connect your tools, and bring AI into the workflows your team uses every day.</p>
+          <div class="actions">
+            <a class="button button-primary" href="portfolio.html">Explore my work</a>
+            <button type="button" class="button" data-contact>Discuss a project</button>
+          </div>
+          <p class="credential">Make.com Level 5 Expert Certified</p>
+        </div>
+        <div class="hero-art">
+          <div class="hero-portrait">
+            <img src="images/luffy-golden-sea-cutout.png" width="1672" height="941" fetchpriority="high" alt="Luffy holding his straw hat">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap stack-bar" aria-labelledby="tool-stack-title">
+      <div class="stack">
+        <h2 class="tools-heading" id="tool-stack-title">Tools</h2>
+        <div class="tools-viewport">
+          <ul class="tool-list" id="hero-tools" role="list">
+            <li data-tool="make">Make.com</li>
+            <li data-tool="n8n">n8n</li>
+            <li data-tool="zapier">Zapier</li>
+            <li data-tool="openai">OpenAI</li>
+            <li data-tool="google">Google</li>
+            <li data-tool="shopify">Shopify</li>
+            <li data-tool="retell">Retell AI</li>
+            <li data-tool="supabase">Supabase</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="doors" id="door-explorer" aria-labelledby="doors-title"
+      data-pin-media="(prefers-reduced-motion: no-preference) and (min-width: 701px) and (min-height: 42rem), (prefers-reduced-motion: no-preference) and (max-width: 700px) and (min-height: 38rem)">
+      <script>
+        (() => {
+          const track = document.currentScript.parentElement;
+          if (!matchMedia(track.dataset.pinMedia).matches) return;
+          track.classList.add('is-pinned');
+          addEventListener('load', () => {
+            if (!track.hasAttribute('data-door-controller')) track.classList.remove('is-pinned');
+          }, { once: true });
+        })();
+      </script>
+      <div class="doors-viewport">
+        <div class="doors-inner">
+          <div class="doors-heading">
+            <h2 id="doors-title">Pick a door</h2>
+            <p class="doors-description">Choose an area to see what I build.</p>
+          </div>
+          <div class="door-grid">
+            <div class="door-slot">
+              <article class="door-card door-blue">
+                <div class="door-frame">
+                  <div class="door-interior" aria-hidden="true"></div>
+                  <button type="button" class="door-button" aria-expanded="false" aria-controls="door-panel-0" aria-label="Workflow automation">
+                    <span class="door-leaf" aria-hidden="true"><span class="door-window" aria-hidden="true"></span><span class="door-knob" aria-hidden="true"></span></span>
+</button>
+                </div>
+                <h3>Workflow automation</h3>
+                <div class="door-panel" id="door-panel-0" hidden>
+                  <p>Connect the tools your team uses and automate the manual steps between them.</p>
+                  <a class="text-link" href="portfolio.html?filter=workflow">Explore workflows</a>
+                </div>
+              </article>
+            </div>
+            <div class="door-slot">
+              <article class="door-card door-lilac">
+                <div class="door-frame">
+                  <div class="door-interior" aria-hidden="true"></div>
+                  <button type="button" class="door-button" aria-expanded="false" aria-controls="door-panel-1" aria-label="API integrations">
+                    <span class="door-leaf" aria-hidden="true"><span class="door-window" aria-hidden="true"></span><span class="door-knob" aria-hidden="true"></span></span>
+</button>
+                </div>
+                <h3>API integrations</h3>
+                <div class="door-panel" id="door-panel-1" hidden>
+                  <p>Connect systems through custom APIs, OAuth 2.0, and webhooks.</p>
+                  <a class="text-link" href="portfolio.html?filter=api">Explore integrations</a>
+                </div>
+              </article>
+            </div>
+            <div class="door-slot">
+              <article class="door-card door-green">
+                <div class="door-frame">
+                  <div class="door-interior" aria-hidden="true"></div>
+                  <button type="button" class="door-button" aria-expanded="false" aria-controls="door-panel-2" aria-label="AI voice & RAG">
+                    <span class="door-leaf" aria-hidden="true"><span class="door-window" aria-hidden="true"></span><span class="door-knob" aria-hidden="true"></span></span>
+</button>
+                </div>
+                <h3>AI voice & RAG</h3>
+                <div class="door-panel" id="door-panel-2" hidden>
+                  <p>Give voice agents access to business context and send call outcomes to your CRM.</p>
+                  <a class="text-link" href="portfolio.html?filter=ai-voice">Explore AI projects</a>
+                </div>
+              </article>
+            </div>
+            <div class="door-slot">
+              <article class="door-card door-amber">
+                <div class="door-frame">
+                  <div class="door-interior" aria-hidden="true"></div>
+                  <button type="button" class="door-button" aria-expanded="false" aria-controls="door-panel-3" aria-label="Case studies">
+                    <span class="door-leaf" aria-hidden="true"><span class="door-window" aria-hidden="true"></span><span class="door-knob" aria-hidden="true"></span></span>
+</button>
+                </div>
+                <h3>Case studies</h3>
+                <div class="door-panel" id="door-panel-3" hidden>
+                  <p>Explore nine projects covering automation, AI, and API integrations.</p>
+                  <a class="text-link" href="portfolio.html">Browse case studies</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-heading"><div><h2 id="services-title">How I can help</h2></div></div>
+        <div class="service-grid">
+        <article class="service-card">
+          <h3>Workflow automation</h3>
+          <p>Connect the tools your team already uses and automate the work that moves between them.</p>
+          <p class="service-tools">Make.com, n8n, Zapier</p>
+        </article>
+        <article class="service-card">
+          <h3>Custom API integrations</h3>
+          <p>Build private app modules and connect systems through REST APIs, OAuth 2.0, and webhooks.</p>
+          <p class="service-tools">REST APIs, OAuth 2.0, Webhooks</p>
+        </article>
+        <article class="service-card">
+          <h3>AI voice & knowledge systems</h3>
+          <p>Build voice agents that answer with business context and capture the outcomes in your CRM.</p>
+          <p class="service-tools">Retell AI, Supabase, RAG</p>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section class="about-track" id="about" aria-labelledby="about-title"
+      data-pin-media="(prefers-reduced-motion: no-preference) and (min-height: 34rem), (prefers-reduced-motion: no-preference) and (max-width: 760px) and (orientation: portrait)">
+      <script>
+        (() => {
+          const track = document.currentScript.parentElement;
+          if (!matchMedia(track.dataset.pinMedia).matches) return;
+          track.classList.add('is-pinned');
+          addEventListener('load', () => {
+            if (!track.hasAttribute('data-about-controller')) track.classList.remove('is-pinned');
+          }, { once: true });
+        })();
+      </script>
+      <div class="about-viewport">
+        <div class="wrap section about">
+          <div><h2 id="about-title">I’m Mubashir Khalil</h2></div>
+          <div class="about-copy">
+            <div class="about-panel" data-state="active">
+              <p>I’m a Make.com Level 5 Expert Certified developer specializing in workflow automation, private app integrations, and AI voice agents.</p>
+              <p>I build workflows with clear data schemas, explicit error handling, and documentation your team can use to maintain them.</p>
+            </div>
+            <div class="about-panel" data-state="after">
+              <h3>Less manual work</h3>
+              <p>I automate repetitive work like moving data between tools, routing requests, and sending follow-ups. Your team spends less time on manual tasks and can focus on decisions that need their judgment. I start by mapping where work slows down. When a request needs a person, the workflow sends it to the right teammate with the context they need.</p>
+            </div>
+            <div class="about-panel" data-state="after">
+              <h3>Built for your team</h3>
+              <p>I build around the tools your team already uses and test each workflow with realistic inputs before handoff. I show your team how to review runs, recover from common errors, and make routine updates as the process changes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="process" id="my-process" aria-labelledby="process-title">
+      <div class="process-viewport">
+        <div class="wrap process-layout">
+          <div class="process-heading">
+            <h2 id="process-title">From idea to handoff</h2>
+            <div class="process-words" aria-hidden="true">
+              <span class="process-slide" data-process-stage="0">Map</span>
+              <span class="process-slide" data-process-stage="1">Build</span>
+              <span class="process-slide" data-process-stage="2">Hand off</span>
+            </div>
+          </div>
+          <div class="process-steps">
+            <article class="process-slide" data-process-stage="0">
+              <h3>Map the workflow</h3>
+              <p>Trace the manual steps, the tools involved, and the decisions your team makes along the way.</p>
+            </article>
+            <article class="process-slide" data-process-stage="1">
+              <h3>Build and test</h3>
+              <p>Connect systems, handle exceptions, and test the workflow against realistic inputs.</p>
+            </article>
+            <article class="process-slide" data-process-stage="2">
+              <h3>Document and hand off</h3>
+              <p>Show your team how to monitor runs, recover from errors, and update the workflow as needs change.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="#top"><span>Mubashir Khalil</span></a>
+    <span>© 2026 Mubashir Khalil</span>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
+
+  <dialog id="contact-dialog" aria-labelledby="inquiry-title">
+    <form method="dialog" class="dialog-close"><button aria-label="Close contact form">Close</button></form>
+    <h2 id="inquiry-title">Tell me about your workflow</h2>
+  </dialog>
+  <script>
+    const MAKE_WEBHOOK_URL = "https://hook.eu2.make.com/3d6pskw4te1hku4bisk2hfuanvilad87";
+
+  </script>
+</body>
+</html>
